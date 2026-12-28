@@ -1,0 +1,571 @@
+{
+  "schema": "silica-release/2",
+  "license": "Apache-2.0",
+  "notes": "Built from the included source. Check import, compilation and runtime on the receiving server separately.",
+  "files": {
+    ".gitattributes": {
+      "sha256": "a391d3c120b5c75611b7e29edf04abd2669df9437457284c44f9264e48bc8933"
+    },
+    ".gitignore": {
+      "sha256": "3969baa356fdcc6f0b3eed83396ff2ab94eed4d6722a2fc1c00d541a1f35f944"
+    },
+    "BUILD.md": {
+      "sha256": "b30d640bc23acb743111069b28f58c93ec14a076080c83e41c252fdc8fc3b10e"
+    },
+    "CHANGELOG.md": {
+      "sha256": "3e79c4cafb504a21f8913e4e0e66f2ff7b1192a127c6f564aab379c8b5fa9bdd"
+    },
+    "LICENSE": {
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "NOTICE.md": {
+      "sha256": "d434c2ff7d9e40a1d97bef80341bca220bf10220673b1488bdca825ad63ed6c2"
+    },
+    "README.md": {
+      "sha256": "d0436cedd04c8b468dd220ad37689e23eb29166ca09434bdbd9624fa4e15c7f5"
+    },
+    "SECURITY.md": {
+      "sha256": "a803c0dc6a06ae87d54f85a457ac7f6df89258cda4f1b0e2ef0b5b1e463a97dd"
+    },
+    "THIRD-PARTY-NOTICES.md": {
+      "sha256": "23d29c11e21d9d2daf2cc8691ef1c416f5a2b3906fcd8576cc03060cd45adf12"
+    },
+    "ai/Silica-AI-Kit.zip": {
+      "sha256": "f4bdceb569813a0e1a7e5e74adccdf17ba2795b96136e32059f80d52d0239432"
+    },
+    "ai/Silica-skill.zip": {
+      "sha256": "e6de4648c0606d0af339c83a495a753b4655ea8e035d75ce18b5f5558b9d6c86"
+    },
+    "ai/manifest.json": {
+      "sha256": "e90fd4019c831cb1292a471a0bf49ace3a7ed7501ee4642f68ca2323e5e45dd5"
+    },
+    "consumer/acquisition/GetSilica.cs": {
+      "sha256": "0aec657299c3a686b2ef00ce025cff4a837e57cfbe5eab202efbe66eff86d98d"
+    },
+    "consumer/acquisition/GetSilicaDocuments.cs": {
+      "sha256": "895d95eead18eb9a5481f275bfcfb9ea5406de6d97735d6c38ce880215176034"
+    },
+    "consumer/acquisition/GetSilicaIO.cs": {
+      "sha256": "701d62c2718af2b85aa1a859cec4ce9b102c5c5b08b2e9286a16c71600c37d8f"
+    },
+    "consumer/acquisition/GetSilicaLocations.cs": {
+      "sha256": "c35eebf2b813597069acfb8525ede3fba65ebc85f6f40446fbea9015b7360c29"
+    },
+    "consumer/acquisition/GetSilicaTraversal.cs": {
+      "sha256": "05b9eb282af9bb2cc71f6f26f3fc24044353769902bb0760bb6f030f5fd8d644"
+    },
+    "consumer/acquisition/SilicaPayload.cs": {
+      "sha256": "5300d72468e5ff0dc029d071a1dd160b56f0eb3bd1fedd13d053eb79ba63c726"
+    },
+    "consumer/acquisition/SilicaValue.cs": {
+      "sha256": "fe13e2b1857c314df0432aa0f40c3bcb01b5745245e1b41850efcd8bc38629d8"
+    },
+    "consumer/functions/Cleanup.cs": {
+      "sha256": "c46a0b73eace9405136d447c678bc4e5d72f2d47b78a0ae447a6bc10d9fb4dab"
+    },
+    "consumer/functions/ReadDocument.cs": {
+      "sha256": "215af1d228e0fc263a3e1e7d2c4187cd3f3eef47f7c14fe14d034700fda4dfd1"
+    },
+    "consumer/functions/SampleStatus.cs": {
+      "sha256": "e1ee8452ff6533eb9ac62e1accf289e445951f4398e8f3ce5fece0b6f0054f69"
+    },
+    "consumer/functions/Workflow.cs": {
+      "sha256": "50860bc950e5ff9ab43a1b029350f023be24c7b1c3f6597d28ecac475bebf1c2"
+    },
+    "consumer/guide/FirstCall.cs": {
+      "sha256": "9444f65283e7cb157ec379021fbc56a8e0c7675f5aeb0655975ea8e589807eae"
+    },
+    "consumer/guide/MemoryDocument.cs": {
+      "sha256": "a6366362e0dd6934faef3593422a77248ab82c0400307283f7100bbacbd992b5"
+    },
+    "consumer/teaching/Lesson01.cs": {
+      "sha256": "91ed23e930e459454e9f115b8809a26d09ac25f9655fc6cad2020f8efc7c9305"
+    },
+    "consumer/teaching/Lesson02.cs": {
+      "sha256": "c2ede937508be6cb1a4c805d8bda828d6f2d74d94d627e6f0000da91837ef857"
+    },
+    "consumer/teaching/Lesson03.cs": {
+      "sha256": "34a06e5ba33be8e8f782621537954bc36d9bb507e570db882896b12ab1498074"
+    },
+    "consumer/teaching/Lesson03Failure.cs": {
+      "sha256": "7136499f6f2c86e1b1da528925fa8b0293d98fd9ba8ab26e6c89038688d686a5"
+    },
+    "consumer/teaching/Lesson04.cs": {
+      "sha256": "65c782e5f138cd5897d7dae6ba76dc31989cbb6460781c59e97788111e6f8868"
+    },
+    "consumer/teaching/Lesson05.cs": {
+      "sha256": "8eed6ad761ea18946010ab44cab6fbb4487ba0a54ed489b69e3caa9380c7f514"
+    },
+    "consumer/teaching/Lesson06.cs": {
+      "sha256": "3b036a7ee40dd24eab1bdffc3f5b07b81b49bea57181c4807d912de185d2546d"
+    },
+    "consumer/teaching/Lesson07.cs": {
+      "sha256": "56a34971a41597e3be48a51531c29dd0e19f0edba8a413307b7de188b34952c2"
+    },
+    "consumer/teaching/Lesson08.cs": {
+      "sha256": "540aee39849d2195a76349208f311f3fa89d1e512f997f6d1fbff7a185b90947"
+    },
+    "consumer/teaching/Lesson09.cs": {
+      "sha256": "f9a63553fa41a5ead809cb8cf19c99f8997192d5ad406e84c404efe5f79f5cc7"
+    },
+    "consumer/teaching/Lesson10.cs": {
+      "sha256": "779a88c527eb6fe32c5f2a827bd265ceeb126718cc617785efa4e0448f56fc10"
+    },
+    "consumer/teaching/Lesson11.cs": {
+      "sha256": "ee80b2a346a748bf49d3927d4479864d4c6ebf70e4b6db4270552d514747c91e"
+    },
+    "consumer/teaching/SkillExercise.cs": {
+      "sha256": "f06571fa179c7aea57bb10cc52d7b42af7b7a33a7c24811565d0d9608d01df7d"
+    },
+    "consumer/teaching/Solution01.cs": {
+      "sha256": "b62d29c2d9ef6b95604857ca744fa0ef44572309cd211bc5862a0c2ab5552b41"
+    },
+    "consumer/teaching/Solution02.cs": {
+      "sha256": "85229e564e7aab7b1d30655d6cd4f2ce562db87acf086674c326ad3978bd673b"
+    },
+    "consumer/teaching/Solution03.cs": {
+      "sha256": "89f4d1ad648e772f8a78f5099a87d4737005df79ce6ca2074d1e3459231a6006"
+    },
+    "consumer/teaching/Solution04.cs": {
+      "sha256": "4fe05c5ffbc5085410c5f19a1eb15bb1925fdc6c9f539b48380713dce733f2ec"
+    },
+    "consumer/teaching/Solution05.cs": {
+      "sha256": "6f4b0365cb97f2cd01b80d1bac93f35f49b9395aa7768d9c067167bf799c1851"
+    },
+    "consumer/teaching/Solution06.cs": {
+      "sha256": "87f863be4cdb4150aba6f11f0387282d9a7eeb7f0678f6635ef50e36ab38f5c0"
+    },
+    "consumer/teaching/Solution07.cs": {
+      "sha256": "d993e2a8f8f0b020de136f10753a9864cd444de5ace6f50951fa0297a609dbe8"
+    },
+    "consumer/teaching/Solution08.cs": {
+      "sha256": "f63c48f66ab7f171cc5a327b61782cb323ad23a0f974792148992647c8fc47e8"
+    },
+    "consumer/teaching/Solution09.cs": {
+      "sha256": "ecba7d06cc13c66b62a6cbd3ce26fa5a1905313f89c8f282beef28e88335142c"
+    },
+    "consumer/teaching/Solution10.cs": {
+      "sha256": "fb51758443be0df33142fe90e332468cb904b2d48cb24e4ee0e9bd291b6f1280"
+    },
+    "consumer/teaching/Solution11.cs": {
+      "sha256": "918727c709bf6c18efb80a9f81b4f43386f01019619c80ad7cf7a9269c52e542"
+    },
+    "contracts/native-signatures.json": {
+      "sha256": "63c58aa1815bba9616cf4664c23d8a4747bc54b4ce1464b7aad18cf0a0f6ce7f"
+    },
+    "contracts/native-targets.json": {
+      "sha256": "76fac2920d05aec8baa0847a16c310dc51ce583702163bc61ae7ec1bf6cb4cb8"
+    },
+    "contracts/release.json": {
+      "sha256": "70c6307ce7b664d1fd775a4577407596c98a6c2ce67ed0758d63a7b439786894"
+    },
+    "dist/targets/epicor-11.3.200/Silica.efxj": {
+      "sha256": "cdc4f54562b7b4d5d43ddfcbc2ba3ba8e222e247b685b039136fc71b6fe18df5"
+    },
+    "dist/targets/epicor-11.3.200/build-manifest.json": {
+      "sha256": "6eb70b6c50506a5a2fc625bf841bd4700cb29052c6c5c92e84c0371c70ae1395"
+    },
+    "dist/targets/epicor-12.1/Silica.efxj": {
+      "sha256": "f8d7f89a70b5025701a497599a4dd5aa8c7f4531495174862d5208a96c9f0a91"
+    },
+    "dist/targets/epicor-12.1/build-manifest.json": {
+      "sha256": "f17b0e4834fe3ab6ad8497204e876162832e384c160fb755166e110a2728edc0"
+    },
+    "dist/targets/epicor-12.2/Silica.efxj": {
+      "sha256": "ee932a856ce651c082da7ea107cafd2ac4e5478ffca9b32144ecb58ff2af8980"
+    },
+    "dist/targets/epicor-12.2/build-manifest.json": {
+      "sha256": "6d20ab2f315d5587b4dc7cdafa416d6a80b560c8ba878315bb261c9f99d176e2"
+    },
+    "docs/README.md": {
+      "sha256": "0c28d40482cf5a3e09aa0e98e0fbd60ef9c69651ab09eea913608e574627ade7"
+    },
+    "docs/ai/README.md": {
+      "sha256": "1a006c6f167fbb50d732bdcd3d7d2a840993c72b29f144c4837816ead36759a1"
+    },
+    "docs/guide/DOCUMENT.md": {
+      "sha256": "eb1007e6b4a30ad1faf914d873a9fe767c3264af5ff6469f84ddc28690f50b9e"
+    },
+    "docs/guide/FILES.md": {
+      "sha256": "9dfa3ca7a2af4e15effbcabaa3e74e009d732a52902067a8eb8406a89b407379"
+    },
+    "docs/guide/FIRST-CALL.md": {
+      "sha256": "c760e5f9ba9b4fcaed34ddcd65c02eebeda0d03877bd593d981ab1b6eeb82c46"
+    },
+    "docs/lessons/EPICOR.md": {
+      "sha256": "dedc64523b9493f0c44c432e46f095c8dd21026fc8a4d53899cbfa4ae5480a2a"
+    },
+    "docs/lessons/L01.md": {
+      "sha256": "5a3fe483330583520bff5bd4e3bd8bf56f35de5fc537fac258b33c5350499a86"
+    },
+    "docs/lessons/L02.md": {
+      "sha256": "aa99a67816824468851f7c6ae6cc238216bebdd06316de7d4b6d11d60da0b714"
+    },
+    "docs/lessons/L03.md": {
+      "sha256": "13da3679079db7e9c87c22debc44e16f489cbcffcf532e398fd7f06b883a03f6"
+    },
+    "docs/lessons/L04.md": {
+      "sha256": "5cdd7a3f07840c6888e8cf0b4845ea44cff6bbb4e134af417580838d9d77cf72"
+    },
+    "docs/lessons/L05.md": {
+      "sha256": "e65f2d15609e1fad45ad788491dd978c14a8675453cc956f3110270645aa916a"
+    },
+    "docs/lessons/L06.md": {
+      "sha256": "6c30b04c23fe258052c44f6d73571f96ada786af79a0555987d7bb329769390b"
+    },
+    "docs/lessons/L07.md": {
+      "sha256": "9214210e42748d2763c3428fcfed68deb330435970ef5691c0350561ca3f7ff0"
+    },
+    "docs/lessons/L08.md": {
+      "sha256": "51dba4c7292b529c0e7833176fbddea3d4654e61203dc405d586de4ce67aaf8c"
+    },
+    "docs/lessons/L09.md": {
+      "sha256": "a4b01d33733dd57ccda1802e0a77ed85d233def1075540777c475f6ad9b3095f"
+    },
+    "docs/lessons/L10.md": {
+      "sha256": "a3f06fafe795cc822c6039be03c6e22ebd05fd16d373802de3bd41d5c15a3411"
+    },
+    "docs/lessons/L11.md": {
+      "sha256": "7f3e043a04bc0c3ed31d95f6f770f632475b2190094b9926dc0b6746a980ead6"
+    },
+    "docs/lessons/README.md": {
+      "sha256": "516c6cff52aee084597ab98d8d2163b825f680d3144105ecaca7c18392a5664d"
+    },
+    "docs/lessons/solutions/L01.md": {
+      "sha256": "b6b39316f9c1cd05af8a1b584144d0cccd5b084b02b1ea098c4fb4398d5517a8"
+    },
+    "docs/lessons/solutions/L02.md": {
+      "sha256": "e46414a29fb53cb2f93187598091d2bfe3279874a3682e5e7b0dea2bdf07c537"
+    },
+    "docs/lessons/solutions/L03.md": {
+      "sha256": "d9130c987da1d48a60d8737c84acba987df66910ef63ad2930d6a15af3f5ca8d"
+    },
+    "docs/lessons/solutions/L04.md": {
+      "sha256": "105511cd2b295ece9796b78b50ee03edda06b4d10a63bb8325c9217582e550d9"
+    },
+    "docs/lessons/solutions/L05.md": {
+      "sha256": "662046707e08e7e33e275f69cac0cb376ab93083ae0cff1c3aaa6bf487c7b566"
+    },
+    "docs/lessons/solutions/L06.md": {
+      "sha256": "00f41ab65a683f2d05f8d83fd290be97e8937b9da1943d382bceb6214a86862a"
+    },
+    "docs/lessons/solutions/L07.md": {
+      "sha256": "2f3747855495726c70a3d4ad6a82b9169726dd409fa9bd9e8489c9ee135bbd71"
+    },
+    "docs/lessons/solutions/L08.md": {
+      "sha256": "f11473c391cc2a6b66a361ab090b4beb9c26bfbc0a28b3ada9533559a9906c0e"
+    },
+    "docs/lessons/solutions/L09.md": {
+      "sha256": "3984d70f2cbe6934af0da445df1a7afd8db9655495802aafdf4cc5190108cd22"
+    },
+    "docs/lessons/solutions/L10.md": {
+      "sha256": "ff4fcd14b1e566d1747f83f36399054c52a671ccdf293a17d621848c8c0974d3"
+    },
+    "docs/lessons/solutions/L11.md": {
+      "sha256": "ff2f78febbb067fc4ff4dc6f677e5c947be507e0cec67850788bb8564e79b1cc"
+    },
+    "docs/reference/AI-RESOURCES.md": {
+      "sha256": "d16d66f0dc3e67f0f6c1c0173e25135bfaa7823e98e48314b667ee4be95954f5"
+    },
+    "docs/reference/API.md": {
+      "sha256": "e0836f5f1a202531c5a23636408b9595f73d48a7c9a6ccecf487a2efc2723161"
+    },
+    "docs/reference/ARCHITECTURE.md": {
+      "sha256": "f933e066ca335022baed506f941058ec4e5a4aac51621c4c225cbc9422850ca4"
+    },
+    "docs/reference/COMPATIBILITY.md": {
+      "sha256": "0d8cbbe828727199aa2762fe57b41f05c7a81b060965ec0e0d04574fc490323e"
+    },
+    "docs/reference/CONTRACTS.md": {
+      "sha256": "c677be08995ede91831b4c2fb9a42471b4f2343e40a76902756137678a6bcb27"
+    },
+    "docs/reference/INSTALLATION.md": {
+      "sha256": "5ff9b31d02eea524d8a83f81fbedc54b9f8887de2e13c08e28141034794abe12"
+    },
+    "docs/reference/QUICKSTART.md": {
+      "sha256": "0618a977e3dae42b8e6656d3401014b92f19af81fbf33cdc7c2088ec27d00931"
+    },
+    "docs/reference/TROUBLESHOOTING.md": {
+      "sha256": "b7b28a3211a3d2d4335c21b20578538004f414ddbe8ee6bdf6c884e9948e946e"
+    },
+    "examples/Lessons/Lessons.csproj": {
+      "sha256": "9cc98580a5fa32c23de65d68299421beaed86fde5812c3ab0f9e9bbd2cd88c4f"
+    },
+    "examples/Lessons/Program.cs": {
+      "sha256": "af4ce85fbcc5e161a92cc36ab4a65ae9cffb4458df1fe9725dd11d9e9a77482b"
+    },
+    "skills/silica/LICENSE": {
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "skills/silica/NOTICE.md": {
+      "sha256": "d434c2ff7d9e40a1d97bef80341bca220bf10220673b1488bdca825ad63ed6c2"
+    },
+    "skills/silica/SKILL.md": {
+      "sha256": "b7f0cc468eba66e910b9b8892af5ea158917ab7001f8607c0056bc7a6b1ed4d7"
+    },
+    "skills/silica/THIRD-PARTY-NOTICES.md": {
+      "sha256": "23d29c11e21d9d2daf2cc8691ef1c416f5a2b3906fcd8576cc03060cd45adf12"
+    },
+    "skills/silica/assets/FirstCall.cs": {
+      "sha256": "9444f65283e7cb157ec379021fbc56a8e0c7675f5aeb0655975ea8e589807eae"
+    },
+    "skills/silica/assets/Index.cs": {
+      "sha256": "9d29c389965012298775cce22ef42b4238ed27ea265e60244a5c8d71bd0d279c"
+    },
+    "skills/silica/assets/MemoryDocument.cs": {
+      "sha256": "a6366362e0dd6934faef3593422a77248ab82c0400307283f7100bbacbd992b5"
+    },
+    "skills/silica/assets/acquisition/GetSilica.cs": {
+      "sha256": "0aec657299c3a686b2ef00ce025cff4a837e57cfbe5eab202efbe66eff86d98d"
+    },
+    "skills/silica/assets/acquisition/GetSilicaDocuments.cs": {
+      "sha256": "895d95eead18eb9a5481f275bfcfb9ea5406de6d97735d6c38ce880215176034"
+    },
+    "skills/silica/assets/acquisition/GetSilicaIO.cs": {
+      "sha256": "701d62c2718af2b85aa1a859cec4ce9b102c5c5b08b2e9286a16c71600c37d8f"
+    },
+    "skills/silica/assets/acquisition/GetSilicaLocations.cs": {
+      "sha256": "c35eebf2b813597069acfb8525ede3fba65ebc85f6f40446fbea9015b7360c29"
+    },
+    "skills/silica/assets/acquisition/GetSilicaTraversal.cs": {
+      "sha256": "05b9eb282af9bb2cc71f6f26f3fc24044353769902bb0760bb6f030f5fd8d644"
+    },
+    "skills/silica/assets/acquisition/SilicaPayload.cs": {
+      "sha256": "5300d72468e5ff0dc029d071a1dd160b56f0eb3bd1fedd13d053eb79ba63c726"
+    },
+    "skills/silica/assets/acquisition/SilicaValue.cs": {
+      "sha256": "fe13e2b1857c314df0432aa0f40c3bcb01b5745245e1b41850efcd8bc38629d8"
+    },
+    "skills/silica/manifest.json": {
+      "sha256": "736cd53bfa5c66a82ad23fb0d68e6f1b0c486c2bb8c2dc5fd4abb8e60424bcfa"
+    },
+    "skills/silica/references/API.md": {
+      "sha256": "92f60131bfe8d3a5543748b6ca572ed81b9a28fbea6f56de2e91f07ce3292fbc"
+    },
+    "skills/silica/references/COMPATIBILITY.md": {
+      "sha256": "0d8cbbe828727199aa2762fe57b41f05c7a81b060965ec0e0d04574fc490323e"
+    },
+    "skills/silica/references/CONTRACTS.md": {
+      "sha256": "30a36bb42052d86d4a672a6f462f688fdaa74832fd21834ad76ed34e313612be"
+    },
+    "skills/silica/references/DOCUMENT.md": {
+      "sha256": "96d7a69b266815908c8bcbdfe1d6081be53fdc3ea6f7cfbda838f903b68a0938"
+    },
+    "skills/silica/references/FILES.md": {
+      "sha256": "7419ba5a2a58c2fef3934f8e95709730d06d4a8da4d8580a783dbc19eab38857"
+    },
+    "skills/silica/references/FIRST-CALL.md": {
+      "sha256": "971abce426bca2c88cc7134035ca831d7e714e36fe48e6dcf375aadfb987245a"
+    },
+    "skills/silica/references/INSTALLATION.md": {
+      "sha256": "26fdc749b9aed6e92a86d94da02691fa6486c702e4b22b276fbe9878d272c46d"
+    },
+    "skills/silica/references/TROUBLESHOOTING.md": {
+      "sha256": "b7b28a3211a3d2d4335c21b20578538004f414ddbe8ee6bdf6c884e9948e946e"
+    },
+    "skills/silica/references/index.md": {
+      "sha256": "1bb744bf146e2c1659533188e73e39ba79c2776570f68104a0734e5d151a8e05"
+    },
+    "skills/silica/references/native-signatures.json": {
+      "sha256": "63c58aa1815bba9616cf4664c23d8a4747bc54b4ce1464b7aad18cf0a0f6ce7f"
+    },
+    "skills/silica/references/native-targets.json": {
+      "sha256": "76fac2920d05aec8baa0847a16c310dc51ce583702163bc61ae7ec1bf6cb4cb8"
+    },
+    "skills/silica/resources/BUILD.md": {
+      "sha256": "b30d640bc23acb743111069b28f58c93ec14a076080c83e41c252fdc8fc3b10e"
+    },
+    "skills/silica/resources/consumer/functions/Cleanup.cs": {
+      "sha256": "c46a0b73eace9405136d447c678bc4e5d72f2d47b78a0ae447a6bc10d9fb4dab"
+    },
+    "skills/silica/resources/consumer/functions/ReadDocument.cs": {
+      "sha256": "215af1d228e0fc263a3e1e7d2c4187cd3f3eef47f7c14fe14d034700fda4dfd1"
+    },
+    "skills/silica/resources/consumer/functions/SampleStatus.cs": {
+      "sha256": "e1ee8452ff6533eb9ac62e1accf289e445951f4398e8f3ce5fece0b6f0054f69"
+    },
+    "skills/silica/resources/consumer/functions/Workflow.cs": {
+      "sha256": "50860bc950e5ff9ab43a1b029350f023be24c7b1c3f6597d28ecac475bebf1c2"
+    },
+    "skills/silica/resources/consumer/teaching/Lesson01.cs": {
+      "sha256": "91ed23e930e459454e9f115b8809a26d09ac25f9655fc6cad2020f8efc7c9305"
+    },
+    "skills/silica/resources/consumer/teaching/Lesson02.cs": {
+      "sha256": "c2ede937508be6cb1a4c805d8bda828d6f2d74d94d627e6f0000da91837ef857"
+    },
+    "skills/silica/resources/consumer/teaching/Lesson03.cs": {
+      "sha256": "34a06e5ba33be8e8f782621537954bc36d9bb507e570db882896b12ab1498074"
+    },
+    "skills/silica/resources/consumer/teaching/Lesson03Failure.cs": {
+      "sha256": "7136499f6f2c86e1b1da528925fa8b0293d98fd9ba8ab26e6c89038688d686a5"
+    },
+    "skills/silica/resources/consumer/teaching/Lesson04.cs": {
+      "sha256": "65c782e5f138cd5897d7dae6ba76dc31989cbb6460781c59e97788111e6f8868"
+    },
+    "skills/silica/resources/consumer/teaching/Lesson05.cs": {
+      "sha256": "8eed6ad761ea18946010ab44cab6fbb4487ba0a54ed489b69e3caa9380c7f514"
+    },
+    "skills/silica/resources/consumer/teaching/Lesson06.cs": {
+      "sha256": "3b036a7ee40dd24eab1bdffc3f5b07b81b49bea57181c4807d912de185d2546d"
+    },
+    "skills/silica/resources/consumer/teaching/Lesson07.cs": {
+      "sha256": "56a34971a41597e3be48a51531c29dd0e19f0edba8a413307b7de188b34952c2"
+    },
+    "skills/silica/resources/consumer/teaching/Lesson08.cs": {
+      "sha256": "540aee39849d2195a76349208f311f3fa89d1e512f997f6d1fbff7a185b90947"
+    },
+    "skills/silica/resources/consumer/teaching/Lesson09.cs": {
+      "sha256": "f9a63553fa41a5ead809cb8cf19c99f8997192d5ad406e84c404efe5f79f5cc7"
+    },
+    "skills/silica/resources/consumer/teaching/Lesson10.cs": {
+      "sha256": "779a88c527eb6fe32c5f2a827bd265ceeb126718cc617785efa4e0448f56fc10"
+    },
+    "skills/silica/resources/consumer/teaching/Lesson11.cs": {
+      "sha256": "ee80b2a346a748bf49d3927d4479864d4c6ebf70e4b6db4270552d514747c91e"
+    },
+    "skills/silica/resources/consumer/teaching/SkillExercise.cs": {
+      "sha256": "f06571fa179c7aea57bb10cc52d7b42af7b7a33a7c24811565d0d9608d01df7d"
+    },
+    "skills/silica/resources/consumer/teaching/Solution01.cs": {
+      "sha256": "b62d29c2d9ef6b95604857ca744fa0ef44572309cd211bc5862a0c2ab5552b41"
+    },
+    "skills/silica/resources/consumer/teaching/Solution02.cs": {
+      "sha256": "85229e564e7aab7b1d30655d6cd4f2ce562db87acf086674c326ad3978bd673b"
+    },
+    "skills/silica/resources/consumer/teaching/Solution03.cs": {
+      "sha256": "89f4d1ad648e772f8a78f5099a87d4737005df79ce6ca2074d1e3459231a6006"
+    },
+    "skills/silica/resources/consumer/teaching/Solution04.cs": {
+      "sha256": "4fe05c5ffbc5085410c5f19a1eb15bb1925fdc6c9f539b48380713dce733f2ec"
+    },
+    "skills/silica/resources/consumer/teaching/Solution05.cs": {
+      "sha256": "6f4b0365cb97f2cd01b80d1bac93f35f49b9395aa7768d9c067167bf799c1851"
+    },
+    "skills/silica/resources/consumer/teaching/Solution06.cs": {
+      "sha256": "87f863be4cdb4150aba6f11f0387282d9a7eeb7f0678f6635ef50e36ab38f5c0"
+    },
+    "skills/silica/resources/consumer/teaching/Solution07.cs": {
+      "sha256": "d993e2a8f8f0b020de136f10753a9864cd444de5ace6f50951fa0297a609dbe8"
+    },
+    "skills/silica/resources/consumer/teaching/Solution08.cs": {
+      "sha256": "f63c48f66ab7f171cc5a327b61782cb323ad23a0f974792148992647c8fc47e8"
+    },
+    "skills/silica/resources/consumer/teaching/Solution09.cs": {
+      "sha256": "ecba7d06cc13c66b62a6cbd3ce26fa5a1905313f89c8f282beef28e88335142c"
+    },
+    "skills/silica/resources/consumer/teaching/Solution10.cs": {
+      "sha256": "fb51758443be0df33142fe90e332468cb904b2d48cb24e4ee0e9bd291b6f1280"
+    },
+    "skills/silica/resources/consumer/teaching/Solution11.cs": {
+      "sha256": "918727c709bf6c18efb80a9f81b4f43386f01019619c80ad7cf7a9269c52e542"
+    },
+    "skills/silica/resources/docs/lessons/EPICOR.md": {
+      "sha256": "dedc64523b9493f0c44c432e46f095c8dd21026fc8a4d53899cbfa4ae5480a2a"
+    },
+    "skills/silica/resources/docs/lessons/L01.md": {
+      "sha256": "5a3fe483330583520bff5bd4e3bd8bf56f35de5fc537fac258b33c5350499a86"
+    },
+    "skills/silica/resources/docs/lessons/L02.md": {
+      "sha256": "aa99a67816824468851f7c6ae6cc238216bebdd06316de7d4b6d11d60da0b714"
+    },
+    "skills/silica/resources/docs/lessons/L03.md": {
+      "sha256": "13da3679079db7e9c87c22debc44e16f489cbcffcf532e398fd7f06b883a03f6"
+    },
+    "skills/silica/resources/docs/lessons/L04.md": {
+      "sha256": "5cdd7a3f07840c6888e8cf0b4845ea44cff6bbb4e134af417580838d9d77cf72"
+    },
+    "skills/silica/resources/docs/lessons/L05.md": {
+      "sha256": "e65f2d15609e1fad45ad788491dd978c14a8675453cc956f3110270645aa916a"
+    },
+    "skills/silica/resources/docs/lessons/L06.md": {
+      "sha256": "6c30b04c23fe258052c44f6d73571f96ada786af79a0555987d7bb329769390b"
+    },
+    "skills/silica/resources/docs/lessons/L07.md": {
+      "sha256": "9214210e42748d2763c3428fcfed68deb330435970ef5691c0350561ca3f7ff0"
+    },
+    "skills/silica/resources/docs/lessons/L08.md": {
+      "sha256": "51dba4c7292b529c0e7833176fbddea3d4654e61203dc405d586de4ce67aaf8c"
+    },
+    "skills/silica/resources/docs/lessons/L09.md": {
+      "sha256": "a4b01d33733dd57ccda1802e0a77ed85d233def1075540777c475f6ad9b3095f"
+    },
+    "skills/silica/resources/docs/lessons/L10.md": {
+      "sha256": "b8536b08f6f61d6a4c488102ac14b818368bdf85ff80b68311b7ed1a63a5b9e4"
+    },
+    "skills/silica/resources/docs/lessons/L11.md": {
+      "sha256": "7f3e043a04bc0c3ed31d95f6f770f632475b2190094b9926dc0b6746a980ead6"
+    },
+    "skills/silica/resources/docs/lessons/README.md": {
+      "sha256": "bf672a4cf693ca533c0794fbdd01f6c3ccf9080023bc304fb5b4d709076f1b59"
+    },
+    "skills/silica/resources/docs/lessons/solutions/L01.md": {
+      "sha256": "996a92586c4222d0b950890ba13b73ef0c293a9726fc576c3d28f91dcca737f9"
+    },
+    "skills/silica/resources/docs/lessons/solutions/L02.md": {
+      "sha256": "8070858e859f9762ca78f5adf0fbf07f6488c75b33412af3665a0d49ea3276c9"
+    },
+    "skills/silica/resources/docs/lessons/solutions/L03.md": {
+      "sha256": "794fe90e53ad9172c16f07650ecbac7549757b2e715f81d70c603807e14b2dc7"
+    },
+    "skills/silica/resources/docs/lessons/solutions/L04.md": {
+      "sha256": "32597e5f77edd77d3017d0fe8c321950439a7ed46d019cbee277c60cbadbbea5"
+    },
+    "skills/silica/resources/docs/lessons/solutions/L05.md": {
+      "sha256": "5cc4fa8f82ede7c1035b27942b4e28ec75f7abb6b89b2bffbf94ffdda02e93e7"
+    },
+    "skills/silica/resources/docs/lessons/solutions/L06.md": {
+      "sha256": "f24116604d58aa66a907d33bad1f4d8d00593b3eb69cbe085f6f949ca41f183b"
+    },
+    "skills/silica/resources/docs/lessons/solutions/L07.md": {
+      "sha256": "5e9a44b0e19c6edb2397e8b1b481f85a2904cdde22b6dd0aaec2b6a06301d801"
+    },
+    "skills/silica/resources/docs/lessons/solutions/L08.md": {
+      "sha256": "e70a5216f2885d1cd787fff832036b0e99baef9415f96be7a6c2fb9410e5bee2"
+    },
+    "skills/silica/resources/docs/lessons/solutions/L09.md": {
+      "sha256": "348360fd0797d1f997abd09b1cd5068e18ab91110cd9fb34a6176572d9c051c1"
+    },
+    "skills/silica/resources/docs/lessons/solutions/L10.md": {
+      "sha256": "1a3ff8f483e0c339dac23febfbc96f74f9af06c682d9ee9bb30d85c259eff559"
+    },
+    "skills/silica/resources/docs/lessons/solutions/L11.md": {
+      "sha256": "e873ab0371fb8ba4d2d6058d77ce184ccbb7f54c59676c1b15ffdc4226ee06d5"
+    },
+    "skills/silica/resources/examples/Lessons/Program.cs": {
+      "sha256": "af4ce85fbcc5e161a92cc36ab4a65ae9cffb4458df1fe9725dd11d9e9a77482b"
+    },
+    "skills/silica/resources/src/Capabilities.cs": {
+      "sha256": "c5e1aad1c79f7a5bfa52a01b8a658a30abf2941dd2721c6cce09bc4eed88a6ea"
+    },
+    "src/Capabilities.cs": {
+      "sha256": "c5e1aad1c79f7a5bfa52a01b8a658a30abf2941dd2721c6cce09bc4eed88a6ea"
+    },
+    "src/Silica.csproj": {
+      "sha256": "3d7807816505db1dcbd1f18abfc3cefd301d752cdbb870ea679e93e74af28dda"
+    },
+    "src/functions/GetDocumentFactory.cs": {
+      "sha256": "53ece0e92b015ede86eaab59d833825d32dd179973e6171f2970c7d8477c3626"
+    },
+    "src/functions/GetFramework.cs": {
+      "sha256": "872864f412ac66d042b12f2b70ef7ae2c5b4083294a565fd7c3c512161bb8d2d"
+    },
+    "src/functions/GetIOHelpers.cs": {
+      "sha256": "a9f28a1bc013be626ac5398cac63553c82c865293890d2578e1727b47fe3dabf"
+    },
+    "src/functions/GetLocationFactory.cs": {
+      "sha256": "4c5c3e701b1c3f7075515fece1abfc6d86facd74a72db625cc266c0140af95b1"
+    },
+    "src/functions/GetTraversal.cs": {
+      "sha256": "ed7ed97be9b24d9433ac1f04714f6602271cff88cb07abb5e2466e623cf63749"
+    },
+    "tools/BuildTarget.py": {
+      "sha256": "18a901be1c3da2bfe56c4e52205b0fc9f753647bc63e22deb1192a08b2f06a11"
+    },
+    "tools/NativePackage.py": {
+      "sha256": "c49b76315e95f748d4ecc275f3d58ae85afc79e407ea0f0a9dc5db3041b907b7"
+    },
+    "tools/PackageSkill.py": {
+      "sha256": "af04e0fc77b9e721ec8fe54e88f3c2f31fc867a8d466d0b2bbd072cdfcbacb3d"
+    }
+  }
+}

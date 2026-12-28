@@ -1,0 +1,33 @@
+{
+  "epicor-11.3.200": {
+    "epicorVersion": "4.3.200",
+    "sandboxAssemblyVersion": "4.3.200.0",
+    "serverFolders": [
+      "UserData",
+      "CompanyData"
+    ],
+    "documentation": "docs/reference/COMPATIBILITY.md"
+  },
+  "epicor-12.1": {
+    "epicorVersion": "5.1.100",
+    "sandboxAssemblyVersion": "5.1.100.0",
+    "serverFolders": [
+      "UserData",
+      "CompanyData",
+      "FileShare",
+      "Ftp"
+    ],
+    "documentation": "docs/reference/COMPATIBILITY.md"
+  },
+  "epicor-12.2": {
+    "epicorVersion": "5.2.100",
+    "sandboxAssemblyVersion": "5.1.100.0",
+    "serverFolders": [
+      "UserData",
+      "CompanyData",
+      "FileShare",
+      "Ftp"
+    ],
+    "documentation": "docs/reference/COMPATIBILITY.md"
+  }
+}

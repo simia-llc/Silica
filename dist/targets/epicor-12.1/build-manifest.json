@@ -1,0 +1,23 @@
+{
+  "target": "epicor-12.1",
+  "epicorVersion": "5.1.100",
+  "sandboxAssemblyVersion": "5.1.100.0",
+  "serverFolders": [
+    "UserData",
+    "CompanyData",
+    "FileShare",
+    "Ftp"
+  ],
+  "company": "SILICADEMO",
+  "owner": "SILICAOWNER",
+  "contractVersion": 2,
+  "notes": "Built locally. Check import, compilation and runtime on the receiving server separately.",
+  "packageSha256": "f8d7f89a70b5025701a497599a4dd5aa8c7f4531495174862d5208a96c9f0a91",
+  "codeSha256": {
+    "GetDocumentFactory": "53ece0e92b015ede86eaab59d833825d32dd179973e6171f2970c7d8477c3626",
+    "GetFramework": "872864f412ac66d042b12f2b70ef7ae2c5b4083294a565fd7c3c512161bb8d2d",
+    "GetIOHelpers": "a9f28a1bc013be626ac5398cac63553c82c865293890d2578e1727b47fe3dabf",
+    "GetLocationFactory": "4c5c3e701b1c3f7075515fece1abfc6d86facd74a72db625cc266c0140af95b1",
+    "GetTraversal": "ed7ed97be9b24d9433ac1f04714f6602271cff88cb07abb5e2466e623cf63749"
+  }
+}

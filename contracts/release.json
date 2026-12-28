@@ -1,0 +1,5 @@
+{
+  "contractVersion": 2,
+  "packageVersion": "1.0.0",
+  "policy": "One current contract; no parallel or legacy contract support."
+}

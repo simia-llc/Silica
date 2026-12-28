@@ -1,0 +1,13 @@
+.local/
+.tmp/
+**/bin/
+**/obj/
+**/__pycache__/
+*.pyc
+*.dll
+*.pdb
+*.exe
+*.ps1
+dist/candidates/
+dist/native/
+dist/release/

@@ -1,0 +1,94 @@
+{
+  "Silica": {
+    "GetDocumentFactory": [
+      {
+        "Response": true,
+        "ParameterID": 1,
+        "ArgumentName": "oFactory",
+        "Order": 1,
+        "DataType": "System.Data.DataSet",
+        "Optional": false
+      },
+      {
+        "Response": true,
+        "ParameterID": 2,
+        "ArgumentName": "oContractVersion",
+        "Order": 2,
+        "DataType": "System.Int32",
+        "Optional": false
+      }
+    ],
+    "GetFramework": [
+      {
+        "Response": true,
+        "ParameterID": 1,
+        "ArgumentName": "oFramework",
+        "Order": 1,
+        "DataType": "System.Data.DataSet",
+        "Optional": false
+      },
+      {
+        "Response": true,
+        "ParameterID": 2,
+        "ArgumentName": "oContractVersion",
+        "Order": 2,
+        "DataType": "System.Int32",
+        "Optional": false
+      }
+    ],
+    "GetIOHelpers": [
+      {
+        "Response": true,
+        "ParameterID": 1,
+        "ArgumentName": "oHelpers",
+        "Order": 1,
+        "DataType": "System.Data.DataSet",
+        "Optional": false
+      },
+      {
+        "Response": true,
+        "ParameterID": 2,
+        "ArgumentName": "oContractVersion",
+        "Order": 2,
+        "DataType": "System.Int32",
+        "Optional": false
+      }
+    ],
+    "GetLocationFactory": [
+      {
+        "Response": true,
+        "ParameterID": 1,
+        "ArgumentName": "oFactory",
+        "Order": 1,
+        "DataType": "System.Data.DataSet",
+        "Optional": false
+      },
+      {
+        "Response": true,
+        "ParameterID": 2,
+        "ArgumentName": "oContractVersion",
+        "Order": 2,
+        "DataType": "System.Int32",
+        "Optional": false
+      }
+    ],
+    "GetTraversal": [
+      {
+        "Response": true,
+        "ParameterID": 1,
+        "ArgumentName": "oTraversal",
+        "Order": 1,
+        "DataType": "System.Data.DataSet",
+        "Optional": false
+      },
+      {
+        "Response": true,
+        "ParameterID": 2,
+        "ArgumentName": "oContractVersion",
+        "Order": 2,
+        "DataType": "System.Int32",
+        "Optional": false
+      }
+    ]
+  }
+}
